@@ -28,7 +28,7 @@ To release a new version of Oppia, follow the following steps:
     git log --pretty=format:"%h - %an, %ar : %s"
   ```
 
-  (In the future, we should consider also tagging changes with their commit hash, similar to [this](https://github.com/angular/angular.js/blob/master/CHANGELOG.md).)
+  (In the future, we should consider also tagging changes with their commit hash, similar to [this](https://github.com/angular/angular.js/blob/master/CHANGELOG).)
 
 1. Merge the release branch into both `master` and `develop`, and tag the new release:
 

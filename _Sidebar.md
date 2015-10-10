@@ -1,7 +1,7 @@
-  * [README](https://github.com/oppia/oppia/blob/develop/README.md#oppia)
+  * [README](https://github.com/oppia/oppia/blob/develop/README#oppia)
   * **[[Get involved!|Home]]**
     * [[Artists|Contributing-art-to-Oppia]]
-    * [Coders](https://github.com/oppia/oppia/blob/develop/CONTRIBUTING.md)
+    * [Coders](https://github.com/oppia/oppia/blob/develop/CONTRIBUTING)
     * [[Designers|Contributing-to-Oppia's-design]]
     * [[Researchers|Making-Oppia-better]]
     * [[Teachers|Contributing-knowledge-to-Oppia]]

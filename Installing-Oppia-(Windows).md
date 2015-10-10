@@ -14,7 +14,7 @@ These instructions outline how to install Oppia on a Windows machine and run the
 
 4. Install Python setuptools by downloading `ez\_setup.py` from https://pypi.python.org/pypi/setuptools to your home directory, and then typing `python ez_setup.py` in the Git Bash terminal.
 
-5. Clone the oppia repository to your local machine following the instructions in the [README](https://github.com/oppia/oppia/blob/develop/README.md).
+5. Clone the oppia repository to your local machine following the instructions in the [README](https://github.com/oppia/oppia/blob/develop/README).
 
 6. Go to http://nodejs.org. Click "Downloads", then "Other Releases", then "v0.10.33", then download and execute "node-v0.10.33-x86.msi". After executing this, restart your computer, in order to make "node" and "npm" accessible from the command line. More info [here](http://blueashes.com/2011/web-development/install-nodejs-on-windows/).
 
